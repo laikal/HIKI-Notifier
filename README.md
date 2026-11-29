@@ -101,17 +101,17 @@ No account login is required for supported platform monitoring.
 
 ## Download and Run
 
-Download the latest ZIP from:
+Download the latest compressed package from:
 
 https://github.com/laikal/HIKI-Notifier/releases
 
-Extract the full contents of the ZIP and run:
+Extract the full contents of the compressed package and run:
 
 `HIKI Notifier.exe`
 
 No installer is required.
 
-When updating an existing installation, replace the distributed program files together rather than replacing only the EXE. Your existing `settings.json` and `Profiles` data can be kept.
+When updating an existing installation, replace all distributed program files together rather than replacing only the EXE. Your existing `settings.json` and `Profiles` data can be kept.
 
 ---
 
@@ -529,11 +529,11 @@ Third-party trademarks, service names, and externally sourced assets remain subj
 
 ## 다운로드 및 실행
 
-최신 ZIP 파일은 다음 페이지에서 받을 수 있습니다.
+최신 압축파일은 다음 페이지에서 받을 수 있습니다.
 
 https://github.com/laikal/HIKI-Notifier/releases
 
-ZIP 파일의 전체 내용을 압축 해제한 뒤:
+압축파일의 전체 내용을 압축 해제한 뒤:
 
 `HIKI Notifier.exe`
 
@@ -541,7 +541,7 @@ ZIP 파일의 전체 내용을 압축 해제한 뒤:
 
 별도의 설치 프로그램은 필요하지 않습니다.
 
-기존 버전에서 업데이트할 때는 EXE 하나만 교체하지 말고 배포 ZIP의 프로그램 파일 전체를 함께 교체하세요. 기존 `settings.json`과 `Profiles` 데이터는 그대로 유지할 수 있습니다.
+기존 버전에서 업데이트할 때는 EXE 하나만 교체하지 말고 배포 압축파일의 프로그램 파일 전체를 함께 교체하세요. 기존 `settings.json`과 `Profiles` 데이터는 그대로 유지할 수 있습니다.
 
 ---
 
@@ -960,11 +960,11 @@ HIKI Notifier 프로젝트 소스 코드에는 현재 별도의 오픈소스 라
 
 ## ダウンロードと起動
 
-最新版のZIPファイル:
+最新版の圧縮ファイル:
 
 https://github.com/laikal/HIKI-Notifier/releases
 
-ZIPファイルの内容をすべて展開し、
+圧縮ファイルの内容をすべて展開し、
 
 `HIKI Notifier.exe`
 
@@ -972,7 +972,7 @@ ZIPファイルの内容をすべて展開し、
 
 インストーラーは必要ありません。
 
-既存バージョンから更新する場合は、EXEだけではなく配布ZIPのプログラムファイル一式を置き換えてください。既存の `settings.json` と `Profiles` データはそのまま利用できます。
+既存バージョンから更新する場合は、EXEだけではなく配布圧縮ファイルのプログラム一式を置き換えてください。既存の `settings.json` と `Profiles` データはそのまま利用できます。
 
 ---
 
