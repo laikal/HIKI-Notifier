@@ -2,7 +2,7 @@
 
 **English | [한국어](#한국어) | [日本語](#日本語)**
 
-**Current release: v1.294**
+**Current release: v1.295**
 
 A lightweight Windows notification utility for monitoring multiple streaming platforms and new content.
 
@@ -31,12 +31,12 @@ No account login is required for supported platform monitoring.
 > **Fan-made notification utility**  
 > Developed and maintained by Eltax.
 
-### What's new in v1.294
+### What's new in v1.295
 
-- Fixed the platform selection menu not appearing when adding channels.
-- Fixed missing automatic stream-page opening options in profile editing for supported live channels.
-- Improved profile add/edit layout and saved-setting consistency.
-- Fixed an issue where an unexpected window could briefly appear during RPLAY monitoring.
+- Improved channel adding in profile add/edit: enter a supported channel URL and press Enter to add it.
+- Added clearer channel-check status messages so you can see when a channel is being checked, verified, or needs to be checked again.
+- Improved responsiveness while channel information is being checked.
+- Improved multi-channel editing and saving of per-channel notification and automatic page-opening settings.
 
 ---
 
@@ -58,7 +58,7 @@ No account login is required for supported platform monitoring.
 
 ![CHZZK notification example](img/1.27_alret_3.jpg)
 
-> Screenshots show the earlier 1.27 UI; some details may differ in v1.294.
+> Screenshots show the earlier 1.27 UI; some details may differ in v1.295.
 
 ---
 
@@ -151,6 +151,8 @@ https://twitcasting.tv/CHANNEL
 ```
 
 Supported platform URLs are recognized automatically by the installed Providers.
+
+Enter a supported channel URL and press **Enter** to add it to the linked-channel list.
 
 A single streamer profile can contain multiple linked channels, including multiple different channels from the same platform.
 
@@ -428,7 +430,7 @@ Third-party trademarks, service names, and externally sourced assets remain subj
 
 **[English](#hiki-notifier) | 한국어 | [日本語](#日本語)**
 
-**현재 버전: v1.294**
+**현재 버전: v1.295**
 
 **HIKI Notifier**는 여러 스트리밍 플랫폼의 방송 상태와 새 콘텐츠를 확인하고 Windows 알림으로 알려주는 가벼운 상주형 알림 유틸리티입니다.
 
@@ -457,12 +459,12 @@ Third-party trademarks, service names, and externally sourced assets remain subj
 > **팬메이드 방송 알림 프로그램**  
 > Eltax가 제작하고 관리합니다.
 
-### v1.294 주요 변경 사항
+### v1.295 주요 변경 사항
 
-- 채널 추가 시 플랫폼 선택 목록이 나타나지 않던 문제 수정
-- 프로파일 편집에서 지원 라이브 채널의 자동 페이지 열기 설정이 보이지 않던 문제 수정
-- 프로파일 추가·편집 화면 배치와 저장 설정 유지 개선
-- RPLAY 감시 중 불필요한 창이 잠깐 표시되던 현상 개선
+- 프로파일 추가·편집에서 지원 채널 URL을 입력하고 Enter를 눌러 바로 채널을 추가할 수 있도록 개선
+- 채널 확인 중 / 확인 완료 / 다시 확인 필요 상태를 더 쉽게 알 수 있도록 안내 표시 개선
+- 채널 정보를 확인하는 동안에도 프로파일 편집 화면을 계속 사용할 수 있도록 응답성 개선
+- 여러 채널을 함께 편집할 때 채널별 알림 및 방송 페이지 자동 열기 설정의 저장 동작 개선
 
 ---
 
@@ -484,7 +486,7 @@ Third-party trademarks, service names, and externally sourced assets remain subj
 
 ![CHZZK 알림창 예시](img/1.27_alret_3.jpg)
 
-> 위 스크린샷은 1.27 UI 기준으로, v1.294에서는 일부 세부 구성이 다를 수 있습니다.
+> 위 스크린샷은 1.27 UI 기준으로, v1.295에서는 일부 세부 구성이 다를 수 있습니다.
 
 ---
 
@@ -579,6 +581,8 @@ https://twitcasting.tv/CHANNEL
 ```
 
 지원되는 플랫폼 주소는 설치된 Provider를 통해 자동으로 인식됩니다.
+
+지원 채널 URL을 입력하고 **Enter**를 누르면 연결된 채널 목록에 추가됩니다.
 
 하나의 스트리머 프로파일에 여러 채널을 연결할 수 있으며, 같은 플랫폼의 서로 다른 채널도 여러 개 등록할 수 있습니다.
 
@@ -856,7 +860,7 @@ HIKI Notifier 프로젝트 소스 코드에는 현재 별도의 오픈소스 라
 
 **[English](#hiki-notifier) | [한국어](#한국어) | 日本語**
 
-**現在のバージョン: v1.294**
+**現在のバージョン: v1.295**
 
 **HIKI Notifier** は、複数の配信プラットフォームの配信状況や新着コンテンツを確認し、Windows通知で知らせる軽量な常駐型通知ユーティリティです。
 
@@ -885,12 +889,12 @@ HIKI Notifier 프로젝트 소스 코드에는 현재 별도의 오픈소스 라
 > **ファンメイドの配信通知ユーティリティ**  
 > Eltaxが開発・管理しています。
 
-### v1.294 の主な変更点
+### v1.295 の主な変更点
 
-- チャンネル追加時にプラットフォーム選択メニューが表示されない問題を修正
-- プロフィール編集画面で対応する配信チャンネルの自動ページ表示設定が見えない問題を修正
-- プロフィール追加・編集画面の配置と設定の保存動作を改善
-- RPLAY監視中に不要なウィンドウが一時的に表示される問題を改善
+- プロフィール追加・編集で、対応チャンネルURLを入力してEnterを押すだけでチャンネルを追加できるよう改善
+- チャンネルの確認中 / 確認完了 / 再確認が必要な状態を分かりやすく表示するよう改善
+- チャンネル情報の確認中でもプロフィール編集画面を引き続き操作できるよう応答性を改善
+- 複数チャンネル編集時の通知設定と配信ページ自動オープン設定の保存動作を改善
 
 ---
 
@@ -912,7 +916,7 @@ HIKI Notifier 프로젝트 소스 코드에는 현재 별도의 오픈소스 라
 
 ![CHZZK 通知例](img/1.27_alret_3.jpg)
 
-> スクリーンショットは旧1.27 UIのものです。v1.294では一部の表示が異なる場合があります。
+> スクリーンショットは旧1.27 UIのものです。v1.295では一部の表示が異なる場合があります。
 
 ---
 
@@ -1008,6 +1012,8 @@ https://twitcasting.tv/CHANNEL
 ```
 
 対応しているプラットフォームURLは、インストールされているProviderによって自動的に認識されます。
+
+対応チャンネルURLを入力して **Enter** を押すと、リンク済みチャンネル一覧に追加されます。
 
 1つのプロフィールに複数のチャンネルを登録でき、同じプラットフォームの別チャンネルも複数登録できます。
 
